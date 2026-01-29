@@ -1,0 +1,2 @@
+Sum of cube of all digit is : 371
+Yes, it is armstrong number
